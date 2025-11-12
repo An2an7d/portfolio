@@ -1,0 +1,82 @@
+/*************** global styles *************/
+/* html{
+  box-sizing: border-box;
+}
+*, *::before, *::after{
+  box-sizing: inherit;
+} */
+body{
+  color: #343434;
+  margin:0;
+  padding:0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  line-height: 1.5
+}
+.project .content-wrap .floatleft img {
+  width: 300px;
+  margin-right: 10px;
+  margin-top: 15px;
+  border:2px solid black;
+}
+.project .content-wrap .floatleft{
+ float: left;
+ text-align: center;
+}
+
+a {
+  color: #FFE66D;
+  display:inline-block;
+}
+a:hover{
+  text-decoration: none
+}
+h1{
+  font-size: 80px;
+}
+h2{
+  font-size: 35px;
+  line-height: 1;
+}
+h1,h2{
+  font-family: 'Caveat', cursive;
+  font-weight: 400px;
+  margin: 0;
+}
+.content-wrap{
+  width:900px;
+  margin:0 auto;
+  padding: 10px 0;
+}
+/*************** profile *************/
+header{
+  background: #2F3061;
+  color: #F7FFF7;
+}
+
+/*************** project *************/
+.project{
+  background: #F7FFF7;
+}
+.project a{
+  color: #F7FFF7;
+  background: #2F3061;
+  text-decoration: none;
+  padding: 8px;
+  border-radius: 4px;
+}
+.project .content-wrap p{
+  text-align: justify;
+}
+
+/*************** Activities *************/
+.activities{
+  background: #A1C6D7;
+}
+/*************** Education *************/
+
+/*************** contact info *************/
+footer {
+  background: #343434;
+  color: #F7FFF7;
+}
